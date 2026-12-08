@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#12264A">
 <title>Diego Lima | Treinamento e comportamento canino</title>
-<meta name="description" content="Encontre o treinamento ideal para melhorar a convivência com seu cão. Educação, higiene, comportamento e orientação individual.">
+<meta name="description" content="Encontre o treinamento ideal para melhorar a convivência com seu cão. Educação, comportamento e orientação individual.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -29,6 +29,7 @@ body{margin:0;background:var(--white);color:var(--ink);font-family:'Outfit',Aria
 .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .product{position:relative;display:flex;flex-direction:column;min-width:0;padding:26px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 8px 24px #12264A14;transition:transform .2s,box-shadow .2s}
 .product:nth-child(2n){background:var(--pale)}
+.product:last-child:nth-child(odd){grid-column:1/-1}
 .product:hover{transform:translateY(-3px);box-shadow:0 14px 30px #12264A26}
 .product-top{display:flex;align-items:center;gap:14px;margin-bottom:17px}
 .icon{width:52px;height:52px;flex:0 0 52px;display:grid;place-items:center;border-radius:15px;background:var(--white);border:1px solid var(--line);font-size:26px}
@@ -95,24 +96,6 @@ window.addEventListener('load', function() {
       </div>
       <p class="description">Você chama, repete, insiste, e ele nem presta atenção. Veja como ensinar seu cão a ter mais calma e te obedecer.</p>
       <a class="button" href="https://canilmeucaoeducado.github.io/meucaoeducado/">Quero um cão mais calmo</a>
-    </article>
-
-    <article class="product">
-      <div class="product-top">
-        <div class="icon" aria-hidden="true">🚽</div>
-        <div><div class="product-label">Xixi e Cocô no Lugar Certo</div><h3>Ele faz xixi e cocô no lugar errado?</h3></div>
-      </div>
-      <p class="description">Brigar e limpar não ensinam onde é o lugar certo. Conheça o plano de 4 semanas.</p>
-      <a class="button" href="https://canilmeucaoeducado.github.io/banheiro/">Quero ensinar o lugar certo</a>
-    </article>
-
-    <article class="product">
-      <div class="product-top">
-        <div class="icon" aria-hidden="true">🧘</div>
-        <div><div class="product-label">Meu Cão Sem Estresse</div><h3>Ele é reativo, ansioso ou medroso?</h3></div>
-      </div>
-      <p class="description">Ele late, puxa e não te escuta quando algo o incomoda? Falar mais alto ou puxar a guia não ajuda seu cão a se acalmar.</p>
-      <a class="button" href="https://canilmeucaoeducado.github.io/meucaoeducadov2/">Quero ajudar meu cão</a>
     </article>
 
     <article class="product">
